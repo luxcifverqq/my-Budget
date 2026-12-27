@@ -1,18 +1,36 @@
-# ميزانيتي | My Budget | Mon Budget
+# 📱 تطبيق ميزانيتي (Mizaniyati)
 
-A simple, lightweight personal budget web app built with HTML. Available in **Arabic, English, and French**.
+تطبيق أندرويد ذكي وبسيط لإدارة الميزانية الشخصية، تتبع المصاريف والإيرادات، ومتابعة المستحقات ورأس المال والأرباح بسهولة، موجّه خصيصاً لطلبة الجامعة وأصحاب الدخل الشهري.
 
-تطبيق ويب بسيط وخفيف لإدارة الميزانية الشخصية، متوفر باللغات **العربية والإنجليزية والفرنسية**.
+---
 
-## Features | المميزات | Fonctionnalités
-- **Multi-language support:** Arabic (RTL), English, and French.
-- **Track income & expenses:** Easily record and manage your daily finances.
-- **Debts & savings goals:** Keep track of what you owe and monitor your savings progress.
-- **Charts:** Visual breakdown of your budget and spending.
-- **Dark mode:** Comfortable viewing experience in low light.
+## ✨ أبرز المميزات
+- **إدارة الميزانية الشخصية:** تسجيل الدخل والمصاريف اليومية وتصنيفها بوضوح.
+- **تتبع المستحقات والأرباح:** متابعة الديون، رأس المال، وصافي الأرباح بدقة.
+- **مساعد ذكاء اصطناعي مدمج:** لتقديم نصائح وتحليلات مالية تساعدك على تنظيم مصاريفك.
+- **واجهة عربية بسيطة وسريعة:** تصميم عملي ومريح للاستخدام اليومي على الهاتف.
+- **مزامنة سحابية آمنة:** تسجيل الدخول وحفظ البيانات عبر Supabase.
 
-## How to Use | طريقة الاستخدام
-1. Download or clone the repository.
-2. Open `index.html` directly in any web browser—no installation required.
+---
 
-*(Or host it online for free using GitHub Pages from your repository **Settings → Pages**).*
+## 📥 تحميل التطبيق (Android)
+يمكنك تحميل النسخة التجريبية الحالية (`APK`) وتثبيتها مباشرة على هاتفك الأندرويد:
+
+**[⬇️ اضغط هنا لتحميل تطبيق ميزانيتي (app-debug.apk)](رابط_التحميل_هنا)**
+
+> **ملاحظة عند التثبيت:** لأن هذه نسخة تجريبية قبل النشر على Google Play، قد يظهر لك تنبيه من النظام يفيد بأن التطبيق من مصدر غير معروف أو فحص Play Protect — اضغط على **"تثبيت على أي حال / Install anyway"** لإكمال التثبيت.
+
+---
+
+## 🛠️ التقنيات المستخدمة
+- **الواجهة الأمامية:** HTML / CSS / JavaScript
+- **تحويل التطبيق للأندرويد:** Capacitor + Android Studio
+- **قاعدة البيانات وتسجيل الدخول:** Supabase
+- **الذكاء الاصطناعي:** Gemini API عبر Supabase Edge Functions
+
+---
+
+## 👨‍💻 المطور
+تم تطوير هذا التطبيق بواسطة **Abderrahmane Bentra**.
+
+لأي ملاحظات أو اقتراحات لتطوير النسخ القادمة، يمكنك فتح Issue في هذا المستودع.
